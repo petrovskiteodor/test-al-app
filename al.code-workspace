@@ -4,6 +4,9 @@
       "path": "hello-world"
     },
     {
+      "path": "hello-world.Test"
+    },
+    {
       "path": ".AL-Go"
     }
   ],
